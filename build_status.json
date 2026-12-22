@@ -1,19 +1,6 @@
 {
   "builds": [
     {
-      "app": "Aquarium Harmony",
-      "created_at": "2026-12-22T04:16:52Z",
-      "detail": "step 7 of 9: Run actions/upload-artifact@v4",
-      "percent": 63,
-      "repo": "aquarium-harmony",
-      "run_id": 50970591045,
-      "run_name": "Build Aquarium Harmony",
-      "run_url": "https://github.com/jollywr1ncher/aquarium-harmony/actions/runs/50970591045",
-      "state": "in_progress",
-      "updated_at": "2026-12-22T04:17:00Z",
-      "version": "3.0"
-    },
-    {
       "app": "BluWALKIE",
       "created_at": "2026-12-22T00:41:58Z",
       "detail": "",
@@ -38,7 +25,20 @@
       "state": "success",
       "updated_at": "2026-12-22T03:22:23Z",
       "version": "1.0"
+    },
+    {
+      "app": "Aquarium Harmony",
+      "created_at": "2026-12-22T04:16:52Z",
+      "detail": "",
+      "percent": 100,
+      "repo": "aquarium-harmony",
+      "run_id": 50970591045,
+      "run_name": "Build Aquarium Harmony",
+      "run_url": "https://github.com/jollywr1ncher/aquarium-harmony/actions/runs/50970591045",
+      "state": "success",
+      "updated_at": "2026-12-22T04:17:40Z",
+      "version": "3.0"
     }
   ],
-  "updated_at": "2026-12-22T04:17:31Z"
+  "updated_at": "2026-12-22T04:18:59Z"
 }
